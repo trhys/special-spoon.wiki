@@ -1,5 +1,7 @@
 Welcome to the special-spoon wiki!
 
+Current LOC Count -> ~2677
+
 ## Start here
 [Creating an application](https://github.com/trhys/special-spoon/wiki/Creating-a-new-application)
 
