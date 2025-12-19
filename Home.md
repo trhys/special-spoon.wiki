@@ -1,23 +1,12 @@
 Welcome to the special-spoon wiki!
 
-Current LOC Count -> ~2677
+Current LOC Count on master branch (Excluding sandbox project) -> ~2788
 
 ## Start here
 [Creating an application](https://github.com/trhys/special-spoon/wiki/Creating-a-new-application)
 
 
 **See JSON [Key, value] reference:** [Here](https://github.com/trhys/special-spoon/wiki/JSON-Key-and-value-mappings)
-
-todo:
-
-json mapping for->
-
-* sceneManifest.json
-* sceneData.json (per component json -> loader mapping)
-
-how to for->
-
-* creating custom component or system
 
 
 
